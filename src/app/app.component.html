@@ -1,0 +1,22 @@
+<h2>Registro de Socio</h2>
+<form [formGroup]="form" (ngSubmit)="registrar()">
+<input placeholder="Nombre" formControlName="nombre">
+<input placeholder="DNI" formControlName="dni">
+<input placeholder="Email" formControlName="email">
+<input placeholder="Teléfono" formControlName="telefono">
+<button type="submit">Registrar</button>
+</form>
+
+<h2>Solicitudes</h2>
+<table border="1">
+<tr><th>Nombre</th><th>Estado</th><th>Acciones</th></tr>
+<tr *ngFor="let s of solicitudes; let i=index">
+<td>{{s.nombre}}</td>
+<td>{{s.estado}}</td>
+<td>
+<button (click)="verificar(i)">Verificar</button>
+<button (click)="aprobar(i)">Aprobar</button>
+<button (click)="rechazar(i)">Rechazar</button>
+</td>
+</tr>
+</table>

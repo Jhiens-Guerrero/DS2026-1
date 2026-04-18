@@ -1,0 +1,170 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+.serif-font {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Navbar */
+.transition-nav {
+    transition: background 0.4s ease;
+    padding: 20px 0;
+}
+
+.brand-text {
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    font-weight: 700;
+    color: white;
+}
+
+.scrolled .brand-text { color: #1a4a44; }
+.scrolled { background: rgba(255, 255, 255, 0.98) !important; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+
+/* Hero Section */
+.hero-section {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), 
+                      url('principal_club_Nautico.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.tracking-widest { letter-spacing: 6px; }
+
+/* Modales y Formularios */
+.modal-content {
+    border-radius: 0;
+    border: none;
+}
+
+/* Estilo específico para el modal de Login que es más pequeño */
+.modal-sm { max-width: 400px; }
+
+.form-control {
+    border-radius: 0;
+    padding: 10px 15px;
+    border: 1px solid #ced4da;
+}
+
+.form-control:focus {
+    border-color: #1a4a44;
+    box-shadow: none;
+}
+
+.btn-dark {
+    background-color: #212529;
+    border-radius: 0;
+}
+
+/* Enlace a Registro */
+#link-registro {
+    border-bottom: 2px solid #ced4da;
+    transition: 0.3s;
+}
+
+#link-registro:hover {
+    border-color: #1a4a44;
+    color: #1a4a44 !important;
+}
+
+/* Ícono de usuario en círculo */
+.user-circle {
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.user-circle i {
+    font-size: 1.2rem;
+    color: white;
+}
+
+.scrolled .user-circle {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.scrolled .user-circle i {
+    color: #1a4a44;
+}
+
+.user-circle:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+    transform: scale(1.05);
+}
+
+.scrolled .user-circle:hover {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* Dropdown menu personalizado */
+.dropdown-menu {
+    border-radius: 8px;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    border: none;
+    min-width: 200px;
+}
+
+.dropdown-item {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+}
+
+.dropdown-item-text {
+    font-weight: 600;
+    color: #1a4a44;
+}
+
+/* Contenedor de las tarjetas */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Crea las 4 columnas */
+  gap: 20px;
+}
+
+/* El contenedor de la imagen dentro de cada tarjeta */
+.card-image-wrapper {
+  width: 100%;
+  height: 200px; /* Ajusta esta altura a tu gusto */
+  overflow: hidden;
+  border-radius: 8px 8px 0 0; /* Si quieres bordes redondeados arriba */
+}
+
+/* La imagen propiamente dicha */
+.card-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Mantiene la proporción y rellena el espacio */
+  display: block;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card {
+    border-radius: 10px;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}

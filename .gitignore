@@ -1,0 +1,12 @@
+# Dependencias
+node_modules/
+
+# Archivos de sistema y logs
+dist/
+tmp/
+out/
+.DS_Store
+Thumbs.db
+
+# Configuración local
+.env
